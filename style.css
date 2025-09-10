@@ -1,0 +1,250 @@
+/* ===================== RESET & GLOBAL ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===================== HEADER / NAV ===================== */
+header {
+  background: rgb(2, 34, 2);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+header nav a.active,
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== HERO SECTION ===================== */
+.hero {
+  height: 80vh;
+  background: green;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 25px;
+  max-width: 600px;
+}
+
+.hero a {
+  background: #fff;
+  color: #28a745;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero a:hover {
+  background: #28a745;
+  color: #fff;
+}
+
+/* ===================== CONTAINER ===================== */
+.container {
+  width: 80%;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #28a745;
+}
+
+/* ===================== FORMS ===================== */
+form input,
+form textarea,
+form select,
+form button {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+form textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+form button {
+  background: #28a745;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #218838;
+}
+
+.container p {
+  text-align: center;
+  font-size: 14px;
+}
+
+.container p a {
+  color: #28a745;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.container p a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== REPORT CARDS ===================== */
+.report {
+  border: 1px solid #eee;
+  background: #fafafa;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.report:hover {
+  background: #f1f1f1;
+}
+
+.report img {
+  max-width: 200px;
+  border-radius: 6px;
+  margin-top: 10px;
+  display: block;
+}
+
+/* Status Styles */
+.report-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.report-status.pending {
+  background: #ffc107;
+  color: black;
+}
+
+.report-status.resolved {
+  background: #28a745;
+  color: white;
+}
+
+/* ===================== ADMIN BUTTONS ===================== */
+.report button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.report button:first-of-type {
+  background: #28a745;
+  color: white;
+}
+
+.report button:first-of-type:hover {
+  background: #218838;
+}
+
+.report button:last-of-type {
+  background: #ffc107;
+  color: black;
+}
+
+.report button:last-of-type:hover {
+  background: #e0a800;
+}
+
+/* ===================== DASHBOARD ===================== */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard h2 {
+  color: #28a745;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+  background: #084000;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #28a745;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media screen and (max-width: 768px) {
+  .hero h1 { font-size: 36px; }
+  .hero p { font-size: 16px; }
+  header { flex-direction: column; align-items: flex-start; }
+  header nav { margin-top: 10px; }
+}

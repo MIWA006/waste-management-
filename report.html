@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Report Waste - Waste Reporter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Waste Reporter</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="report.html">Report</a>
+      <a href="dashboard.html">My Dashboard</a>
+      <a href="logout.html">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Report Form -->
+  <div class="container">
+    <h2>Report Improper Waste Disposal</h2>
+    <form id="reportForm" enctype="multipart/form-data">
+      <input type="text" id="location" placeholder="Enter Location" required>
+      <textarea id="description" placeholder="Describe the waste issue" required></textarea>
+      <input type="text" id="quantity" placeholder="Quantity of waste (e.g. 5 bags, 2 bins)" required>
+      <input type="file" id="wasteImage" accept="image/*" required>
+      <button type="submit">Submit Report</button>
+    </form>
+  </div>
+
+  <!-- Report List -->
+  <div class="container">
+    <h3>Recent Reports</h3>
+    <div id="reportList">
+      <p>Loading reports...</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Waste Reporter | Powered by FUOYE</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

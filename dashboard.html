@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Dashboard - Waste Reporter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Waste Reporter</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="report.html">Report Waste</a>
+      <a href="dashboard.html" class="active">My Dashboard</a>
+      <a href="#" onclick="logoutUser()">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Dashboard Content -->
+  <div class="container">
+    <h2>My Reports</h2>
+    <div id="userReports">
+      <p>Loading your reports...</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Waste Reporter | Powered by FUOYE</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
